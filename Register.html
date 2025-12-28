@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+    <title>سیستم ثبت نام</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- بخش نمایش کاربران -->
+        <div class="users-section">
+            <h2 class="title">📋 لیست کاربران</h2>
+            <p id="userCount">تعداد کاربران: 0</p>
+            <div class="search-box">
+                <input type="text" id="searchEmail" placeholder="ایمیل کاربر..." />
+                <button id="searchBtn">جستجو</button>
+                <button id="downloadJson">دانلود JSON</button>
+            </div>
+            <div id="userList" class="grid"></div>
+        </div>
+
+        <!-- بخش فرم ثبت نام -->
+        <div class="form-section" dir="rtl">
+            <div class="logo">C</div>
+            <h2 class="title">📝 فرم ثبت نام</h2>
+            <form id="signupForm">
+                <input type="text" id="fullname" name="fullname" placeholder="نام و نام خانوادگی" required>
+
+                <div class="row">
+                    <input type="email" id="email" name="email" placeholder="ایمیل" required>
+                    <select id="age" name="age" required>
+                        <option value="">انتخاب سن</option>
+                    </select>
+                </div>
+
+                <select id="job" name="job" required>
+                    <option value="">انتخاب شغل</option>
+                    <option value="frontend">طراح فرانت‌اند</option>
+                    <option value="backend">برنامه‌نویس بک‌اند</option>
+                    <option value="fullstack">فول‌استک</option>
+                    <option value="uiux">طراح UI/UX</option>
+                </select>
+
+                <div class="buttons">
+                    <button type="submit" class="btn">ثبت نام</button>
+                    <button type="reset" class="btn">ریست</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- نوتیفیکیشن -->
+    <div id="notification" class="notification">
+        <span id="notifText"></span>
+        <div class="progress"></div>
+    </div>
+
+    <script src="Register.js"></script>
+</body>
+
+</html>
